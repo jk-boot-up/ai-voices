@@ -1,3 +1,5 @@
 .DS_Store
 *.part
 alba/
+*.tmp.mp3
+*.mp3
